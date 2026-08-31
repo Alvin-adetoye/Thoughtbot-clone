@@ -17,6 +17,12 @@ nav {
   font-size: 1rem;
   font-weight: 600;
   letter-spacing: 2px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: rgb(32, 19, 19);
+  padding-top: 10px;
 }
 .top-center a {
   color: white;
@@ -56,7 +62,7 @@ main{
   display: flex;
   flex-direction: column;
   text-align: left;
-  margin: 80px auto 60px;
+  margin: 150px auto 60px;
   width: 800px;
 }
 main h1{
@@ -249,12 +255,14 @@ article p {
   text-decoration: 2px underline rgb(255, 199, 38);
 }
 footer {
-  margin-top: 20px;
   padding-top: 50px;
   border-top: 2px solid rgb(47, 28, 28);
   display: flex;
   flex-direction: column;
   font-family: "Inter", sans-serif;
+  padding: 70px 40px 40px;
+  font-size: 1.1rem;
+  color: rgb(183, 186, 183);
 }
 .logo-2 {
   width: 250px;
@@ -263,13 +271,15 @@ footer {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
-  align-items: center;
-  
+  align-items: start;
+  margin-right: 90px;
+  margin-bottom: 70px;
 }
 .footer-nav {
   display: flex;
   flex-direction: row;
-
+  justify-content: space-between;
+  width: 500px;
 }
 .footer-top-nav1,
 .footer-top-nav2,
@@ -277,12 +287,62 @@ footer {
   display: flex;
   flex-direction: column;
 }
+.footer-top-nav1-1,
+.footer-top-nav1-2,
+.footer-top-nav1-3,
+.footer-top-nav2 a,
+.footer-top-nav3 a {
+  margin-bottom: 7px;
+  text-decoration: 2px dotted underline rgb(183, 186, 183);
+  color: rgb(183, 186, 183);
+  text-underline-offset: 3px;
+  transition: color 0.15s ease,text-decoration 0.15s ease;
+}
+.footer-top-nav1-1:hover,
+.footer-top-nav1-2:hover,
+.footer-top-nav1-3:hover,
+.footer-top-nav2 a:hover,
+.footer-top-nav3 a:hover{
+  text-decoration: none;
+  color: rgb(255, 199, 38);
+}
+.footer-top-nav1-4 {
+  text-decoration: 1.5px solid underline rgb(239, 219, 157);
+  color: rgb(239, 219, 157);
+  text-underline-offset: 3px;
+  transition: color 0.15s ease, text-decoration 0.15s ease;
+}
+.footer-top-nav1-4:hover {
+  color: rgb(255, 199, 38);
+  text-decoration: 1.5px solid underline rgb(255, 199, 38);
+}
 .footer-bottom-section {
   display: flex;
   flex-direction: row;
   align-items: center;
   justify-content: space-between;
+  margin-right: 90px;
 }
 .footer-bottom-nav1 {
   
+}
+.footer-bottom-nav1 a{
+  color: rgb(183, 186, 183);
+  text-decoration: 2px dotted underline rgb(183, 186, 183);
+  transition: text-decoration 0.15s ease;
+}
+.footer-bottom-nav1 a:hover {
+  text-decoration: none;
+}
+.contact a{
+  margin-left: 10px;
+}
+.cert {
+  width: 600px;
+  line-height: 20px;
+}
+.others {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
 }
