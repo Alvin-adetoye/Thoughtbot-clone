@@ -241,6 +241,10 @@ article p {
   color: rgb(255, 199, 38);
   text-decoration: none;
 }
+.chev,
+.chev2 {
+  font-size: 0.8rem;
+}
 .pagination-num,
 .pagination-next,
 .pagination-last {
